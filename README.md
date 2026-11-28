@@ -5,7 +5,7 @@
 
 ## Overview
 
-SevaSetu bridges the gap between everyday community needs (elderly assistance, document support, tutoring, essential deliveries, tech help) and willing local volunteers. By replacing informal, fragmented messaging channels with a centralized platform, SevaSetu ensures requests are quickly routed to suitable nearby volunteers based on proximity, skills, category relevance, availability, and reliability.
+SevaSetu bridges the gap between everyday community needs (elderly assistance, document support, tutoring, essential deliveries, tech help) and willing local volunteers. By replacing informal and fragmented messaging channels with a centralized platform, SevaSetu ensures requests are quickly routed to suitable nearby volunteers based on proximity, skills, category relevance, availability, and reliability.
 
 ---
 
