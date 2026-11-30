@@ -13,7 +13,7 @@ SevaSetu bridges the gap between everyday community needs (elderly assistance, d
 
 ```mermaid
 flowchart TD
-    subgraph Client["React Client (Vite + Tailwind + Leaflet)"]
+    subgraph Client["React App (Vite + Tailwind + Leaflet)"]
         A1[Community Member Portal]
         A2[Volunteer Portal]
         A3[Admin Analytics Dashboard]
